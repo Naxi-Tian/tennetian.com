@@ -11,12 +11,13 @@
 /* Preserve the About portrait's original color and tonal balance. */
 .portrait-frame img{filter:none}
 
-/* Modular Drones uses the supplied transparent system icon as its cover. */
-.drone-icon-media{background:var(--acid)}
-.drone-icon-media img{object-fit:contain;padding:24px;filter:none}
-.project-card:hover .drone-icon-media img{filter:none;transform:scale(1.025)}
-.drone-modal{background:var(--acid)}
-.drone-modal img{width:min(440px,80%);height:auto;filter:none}
+/* Preserve the full frame and original colors of the Modular Drones photo. */
+.drone-photo-media{width:100%}
+.drone-photo-media img{object-fit:scale-down;filter:none}
+.project-card:hover .drone-photo-media img{filter:none;transform:none}
+.drone-photo-modal{min-height:0;padding:0;background:#0c121c}
+.drone-photo-modal img{width:min(100%,522px);height:auto}
+
 
 /* Additional project photography and process documentation. */
 .detail-gallery-section{margin-top:45px;padding-top:35px;border-top:1px solid var(--line)}
